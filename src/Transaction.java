@@ -17,4 +17,16 @@ public abstract class Transaction {
     public String getId(){
         return id;
     }
+    public BigDecimal getAmo() {
+        return amo;
+    }
+    public LocalDateTime getDat() {
+        return dat;
+    }
+    public TransactionType getTyp() {
+        return typ;
+    }
+    public String getDes() {
+        return des;
+    }
 }
