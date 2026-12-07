@@ -1,3 +1,3 @@
 public enum TransactionType {
-    INCOME, EXPENCE, TRANSFER
+    INC, EXP, TRA
 }
