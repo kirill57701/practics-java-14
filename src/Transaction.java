@@ -8,6 +8,13 @@ public abstract class Transaction {
     private final TransactionType typ;
     private final String des;
     protected Transaction(String id, BigDecimal amo, LocalDateTime dat, TransactionType typ, String des) {
-
+        this.id = id;
+        this.amo = amo;
+        this.dat = dat;
+        this.typ = typ;
+        this.des = des;
+    }
+    public String getId(){
+        return id;
     }
 }
